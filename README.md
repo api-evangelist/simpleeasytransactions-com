@@ -66,13 +66,13 @@
 
 Simple Easy Transactions (SET) provides a suite of APIs enabling businesses and platforms to collect, convert, and payout funds across traditional banking rails and stablecoin networks. Their offerings include the SET API for comprehensive payment operations, the SET Crypto API Suite for crypto-specific flows, and the SET Direct Deposit API for seamless bank transfers. SET also offers wallet and cash‑out applications, allowing users to manage stablecoin assets and convert them to fiat. The platform emphasizes compliance, security, and developer-friendly documentation, targeting fintechs, PSPs, and e‑commerce merchants seeking integrated payment solutions.
 
-**Areas:** Payments · Stablecoin · API · Crypto · Direct Deposit
+**Areas:** Payments · Stablecoins · Cryptocurrency · Direct Deposit · Crypto Wallet · Stablecoin · API
 
 ## Simple Easy Transactions on APIs.io
 
 Everything profiled for Simple Easy Transactions is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/simpleeasytransactions-com/](https://apis.io/providers/simpleeasytransactions-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (34)
+### APIs (37)
 
 - [Simple Easy Transactions Accounting API](https://apis.io/apis/simpleeasytransactions-com/simpleeasytransactions-com-accounting-api/) — The Accounting API from Simple Easy Transactions — 4 operation(s) for accounting.
 - [Simple Easy Transactions Analytics API](https://apis.io/apis/simpleeasytransactions-com/simpleeasytransactions-com-analytics-api/) — The Analytics API from Simple Easy Transactions — 4 operation(s) for analytics.
@@ -108,6 +108,9 @@ Everything profiled for Simple Easy Transactions is published on APIs.io rather 
 - [Simple Easy Transactions Virtual accounts API](https://apis.io/apis/simpleeasytransactions-com/simpleeasytransactions-com-virtual-accounts-api/) — The Virtual accounts API from Simple Easy Transactions — 7 operation(s) for virtual accounts.
 - [Simple Easy Transactions Wallets API](https://apis.io/apis/simpleeasytransactions-com/simpleeasytransactions-com-wallets-api/) — The Wallets API from Simple Easy Transactions — 13 operation(s) for wallets.
 - [Simple Easy Transactions Ways API](https://apis.io/apis/simpleeasytransactions-com/simpleeasytransactions-com-ways-api/) — The Ways API from Simple Easy Transactions — 2 operation(s) for ways.
+- [Simple Easy Transactions Account API](https://apis.io/apis/simpleeasytransactions-com/simpleeasytransactions-com-account-api/) — Exports of your senders, payments and payout intents.
+- [Simple Easy Transactions Tax API](https://apis.io/apis/simpleeasytransactions-com/simpleeasytransactions-com-tax-api/) — Year-end 1099 data. No names, emails or taxpayer IDs.
+- [Simple Easy Transactions Webhooks API](https://apis.io/apis/simpleeasytransactions-com/simpleeasytransactions-com-webhooks-api/) — Your webhook URL, signing secret, a test ping.
 
 ### Published properties
 
@@ -125,16 +128,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Simple Easy Transactions Agentic Access](https://apis.io/agentic-access/simpleeasytransactions-com/simpleeasytransactions-com-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (40)
 
 The data models the API reads and writes.
 
+- [AccountingConnection](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-accounting-connection/)
+- [AccountingEntry](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-accounting-entry/)
+- [AuditEntry](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-audit-entry/)
+- [BankAccount](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-bank-account/)
 - [Capabilities](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-capabilities/)
+- [CardCheckout](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-card-checkout/)
+- [CardPayment](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-card-payment/)
+- [CashOutAddress](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-cash-out-address/)
+- [CashOutPayment](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-cash-out-payment/)
+- [CloseMatch](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-close-match/)
+- [ClosePeriod](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-close-period/)
+- [ClosePosition](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-close-position/)
+- [CloseWeek](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-close-week/)
+- [ComplianceProfile](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-compliance-profile/)
+- [ConversionAddress](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-conversion-address/)
+- [ConversionPayment](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-conversion-payment/)
+- [Customer](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-customer/)
+- [Deposit](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-deposit/)
 - [Escrow](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-escrow/)
 - [EscrowProposal](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-escrow-proposal/)
 - [EscrowSafeBundle](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-escrow-safe-bundle/)
-- [Payout](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-payout/)
-- [WalletRecoveryBundle](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-wallet-recovery-bundle/)
+- [Event](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-event/)
+- [Invoice](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-invoice/)
+- [InvoiceSchedule](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-invoice-schedule/)
+- [ListPage](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-list-page/)
+- …and 15 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -172,34 +195,34 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 56.9** — strong · rubric 0.28.0 · scored 2026-11-24
+**Kin Score 53.3** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 76.8 |
-| Contract quality | 69.8 |
-| Contract governance | 79.1 |
+| Discoverability | 75.0 |
+| Contract quality | 74.8 |
+| Contract governance | 22.0 |
 | Operational transparency | 52.4 |
-| Developer ergonomics | 54.0 |
+| Developer ergonomics | 49.4 |
 | Access clarity | 17.0 |
 
-**Agent readiness 50.5** — agent-ready (gated down from agent-native)
+**Agent readiness 50.2** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
-| Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | verified |
+| MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | verified |
-| Error Semantics | derived (partial credit) |
+| Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
-| Event Surface Described | unknown |
-| Agent Skills | unknown |
+| Event Surface Described | verified |
+| Agent Skills | derived (partial credit) |
 | Well Known Catalog | yes |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -209,6 +232,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | — |
 | Operation Distinctiveness | mostly (partial credit) |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 27.7** — Payments
 
