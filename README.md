@@ -128,7 +128,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Simple Easy Transactions Agentic Access](https://apis.io/agentic-access/simpleeasytransactions-com/simpleeasytransactions-com-agentic-access/)
 
-#### JSON Schema (40)
+#### JSON Schema (47)
 
 The data models the API reads and writes.
 
@@ -136,6 +136,7 @@ The data models the API reads and writes.
 - [AccountingEntry](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-accounting-entry/)
 - [AuditEntry](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-audit-entry/)
 - [BankAccount](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-bank-account/)
+- [Batch](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-batch/)
 - [Capabilities](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-capabilities/)
 - [CardCheckout](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-card-checkout/)
 - [CardPayment](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-card-payment/)
@@ -154,10 +155,9 @@ The data models the API reads and writes.
 - [EscrowProposal](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-escrow-proposal/)
 - [EscrowSafeBundle](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-escrow-safe-bundle/)
 - [Event](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-event/)
+- [EventWithDelivery](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-event-with-delivery/)
 - [Invoice](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-invoice/)
-- [InvoiceSchedule](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-invoice-schedule/)
-- [ListPage](https://apis.io/schemas/simpleeasytransactions-com/simpleeasytransactions-com-list-page/)
-- …and 15 more published on APIs.io
+- …and 22 more published on APIs.io
 
 #### JSON-LD (1)
 
